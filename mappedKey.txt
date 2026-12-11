@@ -1,0 +1,8 @@
+0: A
+1: B
+2: Y
+3: X
+4: LT
+5: RT
+6: BACK
+7: START
