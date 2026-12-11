@@ -1,0 +1,78 @@
+{
+  "profiles": [
+    {
+      "name": "Browser",
+      "match_keywords": ["chrome", "firefox", "edge", "brave", "zen"],
+      "accent": "#38bdf8",
+      "buttons": {
+        "A": { "label": "Enter",   "type": "hotkey", "keys": ["enter"] },
+        "B": { "label": "Esc",     "type": "hotkey", "keys": ["esc"] },
+        "X": { "label": "Sidebar", "type": "hotkey", "keys": ["ctrl", "alt", "s"] },
+        "Y": { "label": "URL Bar", "type": "hotkey", "keys": ["ctrl", "l"] }
+      },
+      "LAYER_1": {
+        "N":  { "label": "New Tab",     "type": "hotkey", "keys": ["ctrl", "t"] },
+        "NE": { "label": "Reopen Tab",  "type": "hotkey", "keys": ["ctrl", "shift", "t"] },
+        "E":  { "label": "Next Tab",    "type": "hotkey", "keys": ["ctrl", "tab"] },
+        "W":  { "label": "Prev Tab",    "type": "hotkey", "keys": ["ctrl", "shift", "tab"] },
+        "S":  { "label": "Close Tab",   "type": "hotkey", "keys": ["ctrl", "w"] },
+        "SW": { "label": "Back",        "type": "hotkey", "keys": ["alt", "left"] },
+        "SE": { "label": "Forward",     "type": "hotkey", "keys": ["alt", "right"] },
+        "NW": { "label": "Find",        "type": "hotkey", "keys": ["ctrl", "f"] }
+      }
+    },
+    {
+      "name": "Code Editor",
+      "match_keywords": ["visual studio code", "code", "cursor", "antigravity", "vim", "neovim"],
+      "accent": "#34d399",
+      "buttons": {
+        "A": { "label": "Accept",  "type": "hotkey", "keys": ["enter"] },
+        "B": { "label": "Dismiss", "type": "hotkey", "keys": ["esc"] },
+        "X": { "label": "Save",    "type": "hotkey", "keys": ["ctrl", "s"] },
+        "Y": { "label": "Search",  "type": "hotkey", "keys": ["ctrl", "p"] }
+      },
+      "LAYER_1": {
+        "N":  { "label": "Cmd Palette", "type": "hotkey", "keys": ["ctrl", "shift", "p"] },
+        "NE": { "label": "Quick Open",  "type": "hotkey", "keys": ["ctrl", "p"] },
+        "E":  { "label": "Next Editor", "type": "hotkey", "keys": ["ctrl", "pagedown"] },
+        "W":  { "label": "Prev Editor", "type": "hotkey", "keys": ["ctrl", "pageup"] },
+        "S":  { "label": "Terminal",    "type": "hotkey", "keys": ["ctrl", "`"] },
+        "SW": { "label": "Comment",     "type": "hotkey", "keys": ["ctrl", "/"] },
+        "SE": { "label": "Format Doc",  "type": "hotkey", "keys": ["shift", "alt", "f"] },
+        "NW": { "label": "Sidebar",     "type": "hotkey", "keys": ["ctrl", "b"] }
+      }
+    },
+    {
+      "name": "Default",
+      "match_keywords": [],
+      "accent": "#f59e0b",
+      "buttons": {
+        "A": { "label": "Enter",   "type": "hotkey", "keys": ["enter"] },
+        "B": { "label": "Esc",     "type": "hotkey", "keys": ["esc"] },
+        "X": { "label": "Copy",    "type": "hotkey", "keys": ["ctrl", "c"] },
+        "Y": { "label": "Paste",   "type": "hotkey", "keys": ["ctrl", "v"] }
+      },
+      "LAYER_1": {
+        "N":  { "label": "Task View",  "type": "hotkey", "keys": ["cmd", "tab"] },
+        "NE": { "label": "Snap Right", "type": "hotkey", "keys": ["cmd", "right"] },
+        "NW": { "label": "Snap Left",  "type": "hotkey", "keys": ["cmd", "left"] },
+        "E":  { "label": "Switch App", "type": "hotkey", "keys": ["alt", "tab"] },
+        "W":  { "label": "Explorer",   "type": "hotkey", "keys": ["cmd", "e"] },
+        "S":  { "label": "Minimize",   "type": "hotkey", "keys": ["cmd", "down"] },
+        "SW": { "label": "Undo",       "type": "hotkey", "keys": ["ctrl", "z"] },
+        "SE": { "label": "Redo",       "type": "hotkey", "keys": ["ctrl", "y"] }
+      }
+    }
+  ],
+  "shared_layers": {
+    "LAYER_2": {
+      "N":  { "label": "Vol Up",     "type": "hotkey", "keys": ["media_volume_up"] },
+      "S":  { "label": "Vol Down",   "type": "hotkey", "keys": ["media_volume_down"] },
+      "E":  { "label": "Next Track", "type": "hotkey", "keys": ["media_next"] },
+      "W":  { "label": "Prev Track", "type": "hotkey", "keys": ["media_previous"] },
+      "NE": { "label": "Play/Pause", "type": "hotkey", "keys": ["media_play_pause"] },
+      "NW": { "label": "Mute",       "type": "hotkey", "keys": ["media_volume_mute"] },
+      "SE": { "label": "Screenshot", "type": "hotkey", "keys": ["print_screen"] }
+    }
+  }
+}

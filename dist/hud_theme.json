@@ -1,0 +1,51 @@
+{
+  "controls": {
+    "deadzone": 0.2,
+    "right_stick_scroll_speed": 0.4
+  },
+  "geometry": {
+    "outer_radius": 176,
+    "inner_radius": 54,
+    "halo_padding": 4,
+    "wedge_border_width": 2,
+    "pill_width": 100,
+    "pill_height": 26,
+    "pill_gap": 8,
+    "pill_top_margin": 18
+  },
+  "colors": {
+    "wedge_bg": "#18181b",
+    "wedge_border": "#27272a",
+    "outer_halo": "#52525b",
+    "hub_bg": "#09090b",
+    "text_default": "#f4f4f5",
+    "text_active": "#09090b",
+    "text_muted": "#71717a",
+    "layer_2_accent": "#a78bfa",
+    "pill_bg": "#18181b",
+    "pill_border": "#3f3f46",
+    "pill_text": "#e4e4e7",
+    "face_badges": {
+      "A": "#22c55e",
+      "B": "#ef4444",
+      "X": "#3b82f6",
+      "Y": "#eab308"
+    }
+  },
+  "typography": {
+    "font_family": "Segoe UI",
+    "wedge_font_size": 9,
+    "hub_title_size": 7,
+    "hub_direction_size": 9,
+    "pill_font_size": 8
+  },
+  "cursor": {
+    "show_stick_cursor": true,
+    "cursor_radius": 4
+  },
+  "notifications": {
+    "show_mode_toast": true,
+    "show_profile_toast": true,
+    "toast_duration_ms": 1500
+  }
+}
